@@ -1,0 +1,33 @@
+:root {
+  font-family: "Playfair Display", "Times New Roman", serif;
+  line-height: 1.5;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-synthesis: none;
+
+  --pink-900: #6b1633;
+  --pink-800: #a9224f;
+  --pink-700: #c93a68;
+  --pink-600: #e0527d;
+  --pink-500: #ff6d96;
+  --pink-300: #ff9fba;
+  --pink-200: #ffd0de;
+  --pink-100: #fff0f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #ffe3ee, #ffd1e1 40%, #ffc1d6 75%);
+  color: var(--pink-800);
+}
+
+#root {
+  min-height: 100vh;
+}
